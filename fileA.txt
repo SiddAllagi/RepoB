@@ -1,2 +1,3 @@
 Created fileA.txt in RepoA
 This is the first line post the file created in RepoA
+This is the second line post the file created in RepoA
